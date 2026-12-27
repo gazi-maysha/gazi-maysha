@@ -1,7 +1,9 @@
+
 <div align="center">
-  <img src="./maysha-banner.webp" width="100%" alt="Gazi Maysha - Digital Marketer & Brand Specialist" />
+  <img src="./maysha-banner.webp" width="100%" alt="Gazi Maysha - Digital Marketer & Brand Specialist">
 </div>
 
+<br>
 <br/>
 <div align="center">
 
