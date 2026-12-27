@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:2563EB&height=200&section=header&text=GAZI%20MAYSHA&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Marketer%20%7C%20Brand%20Specialist&descAlignY=58&descSize=17" width="100%" />
+</div>
 <div align="center">
 
 # 💙 GAZI MAYSHA
